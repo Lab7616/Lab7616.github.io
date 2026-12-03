@@ -53,13 +53,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .home-page.animation-hidden::before { background-image: none; }
 .site-header {
   display: flex; align-items: center; justify-content: space-between;
-  gap: 18px 32px; flex-wrap: wrap; padding: 20px clamp(20px, 5vw, 80px);
-  background: rgba(3,8,22,.69); border-bottom: 1px solid rgba(190,215,245,.18);
+  gap: 12px 32px; flex-wrap: wrap; padding: 4px clamp(20px, 5vw, 80px);
+  background: #fff; color: #17283a; color-scheme: light; border-bottom: 1px solid #d2dce6;
 }
-.brand { font: bold clamp(26px, 3vw, 34px)/1.2 Georgia, serif; letter-spacing: -.04em; }
+.brand { display: block; width: 196px; max-width: 100%; }
+.brand img { display: block; width: 100%; height: auto; }
+.site-header a:focus-visible { outline-color: #14678c; }
 .site-header nav { display: flex; align-items: center; justify-content: flex-end; gap: 10px clamp(16px, 3vw, 40px); flex-wrap: wrap; }
-.site-header nav a { font-size: .96rem; font-weight: 500; white-space: nowrap; color: var(--muted); }
-.site-header nav a:hover, .site-header nav a[aria-current="page"] { color: white; text-decoration: underline; text-underline-offset: 7px; }
+.site-header nav a { font-size: .96rem; font-weight: 500; white-space: nowrap; color: #344e65; }
+.site-header nav a:hover, .site-header nav a[aria-current] { color: #13283f; text-decoration: underline; text-underline-offset: 7px; }
 .hero { flex: 1; position: relative; display: grid; place-items: center; text-align: center; padding: clamp(65px, 11vh, 130px) 20px; }
 .hero-copy { width: min(100%, 1020px); }
 .eyebrow { margin: 0 0 24px; text-transform: uppercase; font-size: .77rem; letter-spacing: .18em; color: var(--muted); }
@@ -73,7 +75,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .content h1 { font: 400 clamp(36px, 5vw, 58px)/1.2 Georgia, serif; margin: 0 0 25px; }
 .placeholder { color: var(--muted); }
 @media (max-width: 720px) {
-  .site-header { align-items: flex-start; flex-direction: column; gap: 16px; padding: 18px 20px; }
+  .site-header { align-items: flex-start; flex-direction: column; gap: 8px; padding: 4px 20px 14px; }
+  .brand { width: 184px; }
   .site-header nav { justify-content: flex-start; gap: 10px 20px; }
   .site-header nav a { font-size: .88rem; }
   .home-page { --animation-size: min(100vw, 70vh, 560px); --animation-size: min(100vw, 70svh, 560px); }

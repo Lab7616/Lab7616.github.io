@@ -1,11 +1,8 @@
 /* Members v1.0 — scoped styles; the shared Home/Research styles remain unchanged. */
 .members-page{background:#f3f6fa;color:#17283a;color-scheme:light}
-.members-page .site-header,.members-page .site-footer{background:#080f23;color:#f7faff;color-scheme:dark}
-.members-page .site-footer{color:#c6d6ed}
-.members-page .site-header nav a[aria-current]{color:#fff;text-decoration:underline;text-underline-offset:7px}
+.members-page .site-footer{background:#080f23;color:#c6d6ed;color-scheme:dark}
 .members-page .skip-link{color:#fff;z-index:20}
 .members-page a:focus-visible{outline:2px solid #14678c;outline-offset:4px}
-.members-page .site-header a:focus-visible{outline-color:#9ddcff}
 .members-main{flex:1;width:min(100%,1180px);margin:0 auto;padding:36px clamp(20px,4vw,56px) 64px}
 .members-intro{text-align:center;margin-bottom:24px}
 .members-intro .overline{margin:0 0 8px;text-transform:uppercase;letter-spacing:.15em;font-size:.72rem;font-weight:700;color:#365e74}
