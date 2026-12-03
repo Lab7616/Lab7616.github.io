@@ -6,9 +6,30 @@
   <meta name="description" content="Lab7616 — Theoretical Physics, Sogang University.">
   <title>Photo | Lab7616</title>
   <link rel="stylesheet" href="css/style.css">
-  <meta http-equiv="refresh" content="0; url=https://new-cms.sogang.ac.kr/lab7616/6463/subview.do">
-  <link rel="canonical" href="https://new-cms.sogang.ac.kr/lab7616/6463/subview.do">
-  
+  <style>
+    .access-panel { max-width: 440px; margin: 0 auto; }
+    .access-panel .eyebrow { margin-bottom: 16px; }
+    .access-description { color: var(--muted); margin: 0 0 28px; }
+    .access-form { display: grid; gap: 10px; }
+    .access-form label { font-size: .9rem; }
+    .access-form input {
+      width: 100%; padding: 12px 14px; border: 1px solid #7184a1;
+      border-radius: 4px; background: #111b30; color: var(--white);
+      font: inherit;
+    }
+    .access-form input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .access-form button {
+      margin-top: 4px; padding: 11px 16px; border: 1px solid var(--accent);
+      border-radius: 4px; background: var(--accent); color: var(--night);
+      font-weight: 600; cursor: pointer;
+    }
+    .access-form button:hover:not(:disabled) { background: #c5ebff; }
+    .access-form button:disabled { opacity: .5; cursor: not-allowed; }
+    .access-error { color: #ffb4b4; margin: 0; font-size: .9rem; }
+    .access-error:empty { display: none; }
+    .access-return { margin-top: 24px; font-size: .9rem; }
+    .access-return a { color: var(--muted); text-decoration: underline; text-underline-offset: 4px; }
+  </style>
 </head>
 <body class="inner-page">
   <a href="#main" class="skip-link">Skip to content</a>
@@ -23,12 +44,54 @@
     </nav>
   </header>
   <main id="main" class="content">
-    <p class="eyebrow">Lab7616</p>
-    <h1>Photo</h1>
-    <p>Redirecting to the Lab7616 Photo board at Sogang University.</p>
-    <p>If you are not redirected automatically, <a href="https://new-cms.sogang.ac.kr/lab7616/6463/subview.do">open the Photo board</a>.</p>
-    <p><a href="index.html">Return to Lab7616</a>.</p>
+    <section class="access-panel" aria-labelledby="access-title">
+      <p class="eyebrow">Lab7616</p>
+      <h1 id="access-title">Photo</h1>
+      <p class="access-description" id="access-description">Please enter the password to access the Lab7616 Photo board.</p>
+      <form class="access-form" id="access-form" autocomplete="off">
+        <label for="access-password">Password</label>
+        <input id="access-password" type="password" autocomplete="off" inputmode="numeric" aria-describedby="access-description access-error" required disabled>
+        <p class="access-error" id="access-error" role="alert"></p>
+        <button type="submit" id="access-submit" disabled>Continue</button>
+      </form>
+      <noscript><p>JavaScript is required to continue. Please enable JavaScript and reload this page.</p></noscript>
+      <p class="access-return"><a href="index.html">Return to Lab7616</a></p>
+    </section>
   </main>
   <footer class="site-footer">Department of Physics, Sogang University</footer>
+  <script>
+    // Convenience gate only: GitHub Pages cannot enforce server-side authentication.
+    const password = '76157616';
+    const destination = 'https://new-cms.sogang.ac.kr/lab7616/6463/subview.do';
+    const form = document.getElementById('access-form');
+    const input = document.getElementById('access-password');
+    const error = document.getElementById('access-error');
+    const submit = document.getElementById('access-submit');
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (input.value === password) {
+        input.value = '';
+        window.location.assign(destination);
+      } else {
+        error.textContent = 'Incorrect password. Please try again.';
+        input.setAttribute('aria-invalid', 'true');
+        input.value = '';
+        input.focus();
+      }
+    });
+    input.addEventListener('input', function () {
+      error.textContent = '';
+      input.removeAttribute('aria-invalid');
+    });
+    window.addEventListener('pageshow', function () {
+      form.reset();
+      input.value = '';
+      error.textContent = '';
+      input.removeAttribute('aria-invalid');
+    });
+    input.disabled = false;
+    submit.disabled = false;
+  </script>
 </body>
 </html>
