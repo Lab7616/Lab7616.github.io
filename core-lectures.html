@@ -1,30 +1,68 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Lab7616 — Theoretical Physics, Sogang University.">
-  <title>Core Lectures | Lab7616</title>
-  <link rel="stylesheet" href="css/style.css">
-  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Three core lectures in theoretical physics at Lab7616, Sogang University.">
+<title>Core Lectures | Lab7616</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* Core Lectures v1.0 — local styles; common site CSS remains unchanged. */
+.lectures-page{color-scheme:light;background:#f3f6fa;color:#17283a}
+.lectures-page .site-header,.lectures-page .site-footer{background:#080f23;color:#f7faff;color-scheme:dark}
+.lectures-page .site-footer{color:#c6d6ed}
+.lectures-page .skip-link{color:white}
+.lectures-main{flex:1;width:min(100%,1300px);margin:0 auto;padding:clamp(24px,4vw,54px) clamp(18px,4vw,54px)}
+.lectures-intro{text-align:center;margin:0 auto 30px;max-width:760px}
+.lectures-page .overline{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#365e74;margin:0 0 8px}
+.lectures-intro h1{font:400 clamp(34px,4vw,48px)/1.15 Georgia,serif;letter-spacing:-.035em;color:#142f48;margin:0 0 12px}
+.lectures-intro .intro-text{font-size:1rem;color:#486074;margin:0;line-height:1.65}
+.lecture-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.lecture{min-width:0;display:flex;flex-direction:column;padding:clamp(18px,2.1vw,28px);border:1px solid #cfd9e3;border-top:4px solid #265674;border-radius:5px;background:white;gap:14px}
+.lecture:nth-child(2){border-top-color:#466e86}.lecture:nth-child(3){border-top-color:#657f93}
+.lecture-header{min-height:102px}.lecture h2{font:400 clamp(25px,2.3vw,33px)/1.15 Georgia,serif;letter-spacing:-.025em;color:#142f48;margin:8px 0 0}
+.lecture .summary{font-size:.94rem;line-height:1.65;margin:0;color:#344e62}
+.lecture .keywords{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.lecture .keywords li{font-size:.72rem;line-height:1.4;color:#31536a;background:#eef3f7;border:1px solid #dae4ec;padding:4px 7px;border-radius:3px}
+.lecture .reference{border-top:1px solid #dce5ec;padding-top:14px;margin-top:auto}
+.reference .paper-title{font:400 1rem/1.45 Georgia,serif;color:#183a54;margin:6px 0}
+.reference .authors,.reference .citation{font-size:.79rem;line-height:1.5;color:#536a7d;margin:4px 0}
+.lecture .links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px}
+.lecture .links a{font-size:.8rem;font-weight:600;color:#175777;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.lecture .links a.pdf{color:#fff;background:#183a54;border-radius:3px;padding:7px 12px;text-decoration:none}
+.lecture .links a:hover{color:#0a3048}.lecture .links a.pdf:hover{background:#265674;color:#fff}
+.lectures-main a:focus-visible{outline:2px solid #14678c;outline-offset:4px}
+@media(max-width:950px){.lecture-grid{grid-template-columns:1fr;max-width:760px;margin:auto}.lecture-header{min-height:0}.lecture{gap:12px}.lectures-intro{margin-bottom:24px}}
+@media print{.site-header,.site-footer,.skip-link{display:none}.lectures-main{padding:0}.lecture-grid{display:block}.lecture{margin-bottom:12px;break-inside:avoid}.lecture .links a.pdf{color:#183a54;background:none}}
+</style>
 </head>
-<body class="inner-page">
-  <a href="#main" class="skip-link">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Lab7616 home">Lab7616</a>
-    <nav aria-label="Main navigation">
-        <a href="research.html">Research</a>
-        <a href="members.html">Members</a>
-        <a href="core-lectures.html" aria-current="page">Core Lectures</a>
-        <a href="news.html">News</a>
-        <a href="photo.html">Photo</a>
-    </nav>
-  </header>
-  <main id="main" class="content">
-    <p class="eyebrow">Lab7616</p>
-    <h1>Core Lectures</h1>
-    <p class="placeholder">This page is under construction.</p>
-  </main>
-  <footer class="site-footer">Department of Physics, Sogang University</footer>
+<body class="inner-page lectures-page">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header"><a class="brand" href="index.html" aria-label="Lab7616 home">Lab7616</a><nav aria-label="Main navigation"><a href="research.html">Research</a><a href="members.html">Members</a><a href="core-lectures.html" aria-current="page">Core Lectures</a><a href="news.html">News</a><a href="photo.html">Photo</a></nav></header>
+<main id="main" class="lectures-main">
+<div class="lectures-intro"><p class="overline">Theoretical Physics · Lab7616</p><h1>Core Lectures</h1><p class="intro-text">Three core lectures selected from the courses taught by Professor Jeong-Hyuck Park at Sogang University over the past two decades.</p></div>
+<div class="lecture-grid">
+<!-- To add a lecture, duplicate an article and update its title, text and links. -->
+<article class="lecture" aria-labelledby="dft-title">
+<div class="lecture-header"><p class="overline">01 / Gravity</p><h2 id="dft-title">Double Field Theory</h2></div>
+<p class="summary">An introduction to the core ideas of Double Field Theory, written as an invited review for <em>The European Physical Journal C</em>.</p>
+<ul class="keywords" aria-label="Key topics"><li>Double Field Theory</li><li>Closed-string gravity</li><li>Geometry</li></ul>
+<div class="reference"><p class="overline">Lecture notes</p><p class="paper-title">Gravitational Core of Double Field Theory: Lecture Notes</p><p class="authors">Jeong-Hyuck Park</p><p class="citation">Eur. Phys. J. C 85, 1104 (2025)</p><div class="links"><a href="https://arxiv.org/abs/2505.10163" target="_blank" rel="noopener noreferrer">arXiv:2505.10163 [gr-qc]</a><a class="pdf" href="https://arxiv.org/pdf/2505.10163" target="_blank" rel="noopener noreferrer" aria-label="Read PDF: Double Field Theory">Read PDF ↗</a></div></div>
+</article>
+<article class="lecture" aria-labelledby="clifford-title">
+<div class="lecture-header"><p class="overline">02 / Mathematical Physics</p><h2 id="clifford-title">Clifford Algebra</h2></div>
+<p class="summary">Gamma matrices in arbitrary dimensions and signatures, with applications to supersymmetry. Based on the Modave Summer School in Mathematical Physics, Belgium (2005).</p>
+<ul class="keywords" aria-label="Key topics"><li>Gamma matrices</li><li>Spacetime signatures</li><li>Supersymmetry</li></ul>
+<div class="reference"><p class="overline">Lecture notes</p><p class="paper-title">Lecture note on Clifford algebra</p><p class="authors">Jeong-Hyuck Park</p><p class="citation">J. Korean Phys. Soc. 81, 1 (2022)</p><div class="links"><a href="https://arxiv.org/abs/2205.09509" target="_blank" rel="noopener noreferrer">arXiv:2205.09509 [hep-th]</a><a class="pdf" href="https://arxiv.org/pdf/2205.09509" target="_blank" rel="noopener noreferrer" aria-label="Read PDF: Clifford Algebra">Read PDF ↗</a></div></div>
+</article>
+<article class="lecture" aria-labelledby="sym-title">
+<div class="lecture-header"><p class="overline">03 / Hamiltonian Dynamics</p><h2 id="sym-title">Symmetries and Dynamics</h2></div>
+<p class="summary">Constrained Hamiltonian dynamics, emphasizing total rather than extended Hamiltonian systems. The notes examine global and local symmetries, total Noether charges and Grassmannian degrees of freedom.</p>
+<ul class="keywords" aria-label="Key topics"><li>Constrained systems</li><li>Noether charges</li><li>Grassmann variables</li></ul>
+<div class="reference"><p class="overline">Lecture notes</p><p class="paper-title">Symmetries and dynamics in constrained systems</p><p class="authors">Xavier Bekaert and Jeong-Hyuck Park</p><p class="citation">Eur. Phys. J. C 61, 141–183 (2009)</p><div class="links"><a href="https://arxiv.org/abs/0902.4754" target="_blank" rel="noopener noreferrer">arXiv:0902.4754 [math-ph]</a><a class="pdf" href="https://arxiv.org/pdf/0902.4754" target="_blank" rel="noopener noreferrer" aria-label="Read PDF: Symmetries and Dynamics">Read PDF ↗</a></div></div>
+</article>
+</div>
+</main>
+<footer class="site-footer">Department of Physics, Sogang University</footer>
 </body>
 </html>
